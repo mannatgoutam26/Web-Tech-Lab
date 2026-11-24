@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Portal - Government College of Engineering &amp; Technology Jammu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="header">
+  <div id="top">
+    <img src="images/logo.png" alt="College Logo" class="logo">
+    <h1>Government College of Engineering &amp; Technology Jammu</h1>
+  </div>
+  <button id="menuBtn" type="button">&#9776; Menu</button>
+  <div id="nav">
+    <a href="index.html">Home</a>
+    <a href="faculty.html">Faculty</a>
+    <a href="students.html">Students</a>
+    <a href="gallery.html">Photo Gallery</a>
+    <a href="admission.html">Student Admission Form</a>
+    <a href="login.html">Student Login</a>
+    <button id="themeBtn" type="button">Dark Mode</button>
+  </div>
+</div>
+
+<div id="content">
+  <div class="welcome" id="welcome"></div>
+
+  <h2>Student Information</h2>
+  <div class="box profile">
+    <img id="sPhoto" src="" alt="Student Photo" class="profile-pic">
+    <div class="profile-info">
+      <table class="info-table">
+        <tr><td>Name</td><td id="sName"></td></tr>
+        <tr><td>Roll Number</td><td id="sRoll"></td></tr>
+        <tr><td>Branch</td><td id="sBranch"></td></tr>
+        <tr><td>Semester</td><td id="sSemester"></td></tr>
+        <tr><td>Email</td><td id="sEmail"></td></tr>
+      </table>
+      <button id="logoutBtn" type="button" class="btn">Logout</button>
+    </div>
+  </div>
+
+  <h2>Courses</h2>
+  <div class="box">
+    <table>
+      <tr><th>Course Code</th><th>Course Name</th><th>Faculty</th><th>Credits</th></tr>
+      <tr><td>CS</td><td>Web Technology</td><td>Prof. Yawar Azad</td><td>3</td></tr>
+      <tr><td>CS</td><td>C++ &amp; Java</td><td>Prof. Tawqeer Ul Islam</td><td>3</td></tr>
+      <tr><td>CS</td><td>DSD</td><td>Prof. Deepak Sharma</td><td>3</td></tr>
+      <tr><td>CS</td><td>ETP</td><td>Prof. Vikram Singh</td><td>3</td></tr>
+      <tr><td>CS</td><td>Engg. Maths III</td><td>Dr. Heera Saini</td><td>3</td></tr>
+    </table>
+  </div>
+
+  <h2>Marks Calculator</h2>
+  <div class="box">
+    <p>Enter marks out of 100 for each subject.</p>
+    <label>Web Technology:</label>
+    <input type="number" id="m1" min="0" max="100">
+    <label>C++ &amp; Java:</label>
+    <input type="number" id="m2" min="0" max="100">
+    <label>DSD:</label>
+    <input type="number" id="m3" min="0" max="100">
+    <label>ETP:</label>
+    <input type="number" id="m4" min="0" max="100">
+    <label>Engg. Maths III:</label>
+    <input type="number" id="m5" min="0" max="100">
+    <button type="button" id="calcBtn" class="btn">Calculate</button>
+    <button type="button" id="clearBtn" class="btn">Clear</button>
+    <div id="calcResult"></div>
+  </div>
+
+  <h2>localStorage vs sessionStorage</h2>
+  <div class="box">
+    <p><b>sessionStorage</b> (login details): <span id="sessionValue"></span></p>
+    <p>It is cleared when you log out or close this browser tab.</p><br>
+    <p><b>localStorage</b> (theme preference): <span id="localValue"></span></p>
+    <p>It stays saved even after the browser is closed. Press the Dark Mode button to see it change.</p>
+  </div>
+</div>
+
+<button id="topBtn" type="button">&#8593; Top</button>
+
+<div id="footer">
+  <p>Government College of Engineering &amp; Technology Jammu, Jammu and Kashmir</p>
+  <p>Email: info@gcet.com | Phone: 87653XXXXX</p>
+  <p>&copy; 2026 Government College of Engineering &amp; Technology Jammu</p>
+</div>
+
+<script src="js/script.js"></script>
+<script src="js/portal.js"></script>
+<script src="js/calculator.js"></script>
+
+</body>
+</html>
