@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Admission Form - Government College of Engineering &amp; Technology Jammu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="header">
+  <div id="top">
+    <img src="images/logo.png" alt="College Logo" class="logo">
+    <h1>Government College of Engineering &amp; Technology Jammu</h1>
+  </div>
+  <button id="menuBtn" type="button">&#9776; Menu</button>
+  <div id="nav">
+    <a href="index.html">Home</a>
+    <a href="faculty.html">Faculty</a>
+    <a href="students.html">Students</a>
+    <a href="gallery.html">Photo Gallery</a>
+    <a href="admission.html">Student Admission Form</a>
+    <a href="login.html">Student Login</a>
+    <button id="themeBtn" type="button">Dark Mode</button>
+  </div>
+</div>
+
+<div id="content">
+  <h2>Student Admission Form</h2>
+  <form id="admissionForm" action="process_admission.php" method="post" novalidate>
+    <label>Name:</label>
+    <input type="text" id="fullName" name="student_name">
+
+    <label>Roll Number:</label>
+    <input type="text" id="rollNumber" name="roll_number">
+
+    <label>Email:</label>
+    <input type="email" id="email" name="email">
+
+    <label>Date of Birth:</label>
+    <input type="date" id="dob" name="dob">
+
+    <label>Mobile Number:</label>
+    <input type="text" id="mobile" name="mobile" placeholder="10 digit number">
+
+    <label>Gender:</label>
+    <div class="options">
+      <input type="radio" name="gender" value="Male"> Male
+      <input type="radio" name="gender" value="Female"> Female
+      <input type="radio" name="gender" value="Other"> Other
+    </div>
+
+    <label>Course:</label>
+    <select id="course" name="course">
+      <option value="">-- Select Course --</option>
+      <option>B.Tech Computer Science</option>
+      <option>B.Tech Electronics</option>
+      <option>B.Tech Mechanical</option>
+      <option>B.Tech Civil</option>
+    </select>
+    <p id="courseNote"></p>
+
+    <label>Hobbies:</label>
+    <div class="options">
+      <input type="checkbox" name="hobbies[]" value="Reading"> Reading
+      <input type="checkbox" name="hobbies[]" value="Sports"> Sports
+      <input type="checkbox" name="hobbies[]" value="Music"> Music
+      <input type="checkbox" name="hobbies[]" value="Coding"> Coding
+    </div>
+
+    <label>Address:</label>
+    <textarea id="address" name="address" rows="4"></textarea>
+
+    <div class="buttons">
+      <input type="submit" value="Submit">
+      <input type="button" id="resetBtn" value="Reset">
+    </div>
+
+    <div id="formMessage"></div>
+  </form>
+  <p><a href="admin_admissions.php">Admin: manage admission records</a></p>
+</div>
+
+<button id="topBtn" type="button">&#8593; Top</button>
+
+<div id="footer">
+  <p>Government College of Engineering &amp; Technology Jammu, Jammu and Kashmir</p>
+  <p>Email: info@gcet.com | Phone: 87653XXXXX</p>
+  <p>&copy; 2026 Government College of Engineering &amp; Technology Jammu</p>
+</div>
+
+<script src="js/script.js"></script>
+<script src="js/validation.js"></script>
+
+</body>
+</html>

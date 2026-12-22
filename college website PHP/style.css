@@ -1,0 +1,585 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  background-color: #f2f2f2;
+  color: #333;
+}
+
+
+#header {
+  background-color: #1f4e79;
+  color: white;
+}
+
+#top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+}
+
+.logo {
+  width: 70px;
+  height: 70px;
+  border: 2px solid white;
+  margin-right: 15px;
+}
+
+#header h1 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+
+#nav {
+  background-color: #163a5c;
+  display: flex;
+  justify-content: center;
+}
+
+#nav a {
+  display: block;
+  padding: 14px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+#nav a:hover {
+  background-color: #f0a500;
+  color: black;
+}
+
+
+#content {
+  width: 90%;
+  max-width: 1000px;
+  margin: 25px auto;
+}
+
+h2 {
+  font-size: 26px;
+  color: #1f4e79;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #1f4e79;
+  padding-bottom: 5px;
+}
+
+
+.box {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+
+.box p {
+  text-align: justify;
+  margin-bottom: 10px;
+}
+
+.banner {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border: 3px solid #1f4e79;
+  margin-bottom: 20px;
+}
+
+
+.faculty-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  width: 180px;
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border: 1px solid #999;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin: 10px 0 5px;
+  color: #1f4e79;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+th, td {
+  border: 1px solid #999;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #1f4e79;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #eaeaea;
+}
+
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border: 3px solid white;
+}
+
+.gallery img:hover {
+  border-color: #f0a500;
+}
+
+
+form {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 25px;
+  max-width: 600px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 12px;
+  margin-bottom: 4px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #999;
+  font-size: 15px;
+}
+
+.options input {
+  margin-left: 10px;
+}
+
+.options input:first-child {
+  margin-left: 0;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+  padding: 10px 25px;
+  margin-right: 10px;
+  background-color: #1f4e79;
+  color: white;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+  background-color: #f0a500;
+  color: black;
+}
+
+
+#footer {
+  background-color: #1f4e79;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+
+@media (max-width: 700px) {
+  #header h1 {
+    font-size: 22px;
+  }
+
+  #nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .banner {
+    height: 180px;
+  }
+
+  th, td {
+    padding: 5px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 450px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    width: 100%;
+  }
+}
+
+
+
+
+/* ===================== JAVASCRIPT ASSIGNMENT ADDITIONS ===================== */
+
+/* Mobile menu button (hidden on big screens) */
+#menuBtn {
+  display: none;
+  width: 100%;
+  padding: 12px;
+  background-color: #163a5c;
+  color: white;
+  border: none;
+  border-bottom: 1px solid #1f4e79;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Dark mode button inside the nav bar */
+#nav button {
+  background: none;
+  border: none;
+  color: white;
+  padding: 14px 20px;
+  font-size: 16px;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+#nav button:hover {
+  background-color: #f0a500;
+  color: black;
+}
+
+/* General button */
+.btn {
+  padding: 10px 25px;
+  margin-right: 10px;
+  margin-top: 10px;
+  background-color: #1f4e79;
+  color: white;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #f0a500;
+  color: black;
+}
+
+/* Extra input types */
+input[type="password"],
+input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #999;
+  font-size: 15px;
+}
+
+/* Login box (a div now, not a form) */
+.login-box {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 25px;
+  max-width: 600px;
+}
+
+/* Messages */
+.hidden {
+  display: none;
+}
+
+.error {
+  color: #b00020;
+  background-color: #fde8e8;
+  border: 1px solid #b00020;
+  padding: 10px;
+  margin-top: 15px;
+}
+
+.error ul {
+  margin-left: 20px;
+}
+
+.success {
+  color: #1b5e20;
+  background-color: #e8f5e9;
+  border: 1px solid #1b5e20;
+  padding: 10px;
+  margin-top: 15px;
+}
+
+.note {
+  font-size: 14px;
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #fff7e0;
+  border: 1px solid #f0a500;
+}
+
+#dateTime {
+  font-size: 20px;
+  font-weight: bold;
+  color: #1f4e79;
+}
+
+/* Faculty card highlight (mouseover) */
+.card.highlight {
+  border-color: #f0a500;
+  background-color: #fff7e0;
+}
+
+/* Gallery lightbox */
+.gallery img {
+  cursor: pointer;
+}
+
+#lightbox {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.85);
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+#lightbox.show {
+  display: flex;
+}
+
+#lightbox img {
+  max-width: 90%;
+  max-height: 90%;
+  border: 4px solid white;
+}
+
+#closeBtn {
+  position: absolute;
+  top: 10px;
+  right: 30px;
+  color: white;
+  font-size: 45px;
+  cursor: pointer;
+}
+
+/* Back to top button */
+#topBtn {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 10px 15px;
+  background-color: #1f4e79;
+  color: white;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  z-index: 50;
+}
+
+#topBtn:hover {
+  background-color: #f0a500;
+  color: black;
+}
+
+/* Student portal */
+.welcome {
+  background-color: #1f4e79;
+  color: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.profile {
+  display: flex;
+  gap: 25px;
+}
+
+.profile-pic {
+  width: 200px;
+  height: 240px;
+  object-fit: cover;
+  border: 3px solid #1f4e79;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.info-table td:first-child {
+  font-weight: bold;
+  width: 30%;
+}
+
+.student {
+  display: flex;
+  gap: 25px;
+}
+
+.student img {
+  object-fit: cover;
+  border: 3px solid #1f4e79;
+}
+
+.student-info {
+  flex: 1;
+}
+
+.marks-row {
+  margin-bottom: 5px;
+}
+
+/* ===================== DARK MODE ===================== */
+body.dark {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+body.dark .box,
+body.dark .card,
+body.dark form,
+body.dark .login-box,
+body.dark table {
+  background-color: #1e1e1e;
+  border-color: #444;
+  color: #e0e0e0;
+}
+
+body.dark h2,
+body.dark .card h3,
+body.dark #dateTime {
+  color: #f0a500;
+  border-color: #f0a500;
+}
+
+body.dark th {
+  background-color: #163a5c;
+}
+
+body.dark th,
+body.dark td {
+  border-color: #555;
+}
+
+body.dark tr:nth-child(even) {
+  background-color: #2a2a2a;
+}
+
+body.dark input[type="text"],
+body.dark input[type="email"],
+body.dark input[type="date"],
+body.dark input[type="password"],
+body.dark input[type="number"],
+body.dark select,
+body.dark textarea {
+  background-color: #2a2a2a;
+  color: #eee;
+  border-color: #666;
+}
+
+body.dark .card.highlight {
+  background-color: #3a3320;
+}
+
+body.dark .note {
+  background-color: #3a3320;
+  color: #eee;
+}
+
+body.dark .error {
+  background-color: #3b1a1a;
+  color: #ff9a9a;
+}
+
+body.dark .success {
+  background-color: #1a3320;
+  color: #9be3a5;
+}
+
+/* ===================== MOBILE ===================== */
+@media (max-width: 700px) {
+  #menuBtn {
+    display: block;
+  }
+
+  #nav {
+    display: none;
+  }
+
+  #nav.open {
+    display: flex;
+  }
+
+  .profile,
+  .student {
+    flex-direction: column;
+  }
+
+  .student img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* ===================== PHP ASSIGNMENT ADDITIONS ===================== */
+.table-scroll {
+  overflow-x: auto;
+}
+
+/* the delete form should not look like the big admission form */
+.inline-form,
+body.dark .inline-form {
+  display: inline;
+  background: none;
+  border: none;
+  padding: 0;
+}
